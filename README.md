@@ -55,7 +55,6 @@ Examples and figures are in `results/`:
 Grad-CAM shows where the model looks, not which feature it uses. Heatmaps are coarse (7×7 feature maps). The two models use different target layers. Each model was trained once. No multi-layer comparison.
 
 ## Presentation
-- Slides: [`slides/`](slides/) (PowerPoint and PDF)
 -  Slides (PDF, viewable on GitHub): [slides/Grad-CAM on Oxford-IIIT Pets.pdf](slides/Grad-CAM%20on%20Oxford-IIIT%20Pets.pdf)
 - Slides (PowerPoint, download to open): [slides/Grad-CAM on Oxford-IIIT Pets.pptx](slides/Grad-CAM%20on%20Oxford-IIIT%20Pets.pptx)
 
