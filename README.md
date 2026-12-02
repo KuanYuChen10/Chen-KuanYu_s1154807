@@ -56,6 +56,8 @@ Grad-CAM shows where the model looks, not which feature it uses. Heatmaps are co
 
 ## Presentation
 - Slides: [`slides/`](slides/) (PowerPoint and PDF)
+-  Slides (PDF, viewable on GitHub): [slides/Grad-CAM on Oxford-IIIT Pets.pdf](slides/Grad-CAM%20on%20Oxford-IIIT%20Pets.pdf)
+- Slides (PowerPoint, download to open): [slides/Grad-CAM on Oxford-IIIT Pets.pptx](slides/Grad-CAM%20on%20Oxford-IIIT%20Pets.pptx)
 
 ## References and credits
 - R. R. Selvaraju et al., "Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization," ICCV 2017. https://arxiv.org/abs/1610.02391
