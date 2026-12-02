@@ -11,7 +11,7 @@ Course: EEB532 Pattern Recognition, Final Project (Topic 2: Explainable Image Re
 - [How to run](#how-to-run)
 - [Results](#results)
 - [Limitations](#limitations)
-- [Presentation and video](#presentation-and-video)
+- [Presentation](#presentation)
 - [References and credits](#references-and-credits)
 
 ## Goal
@@ -24,7 +24,7 @@ Oxford-IIIT Pet (37 breeds: 25 dogs, 12 cats). It is downloaded automatically by
 The official trainval part is split 80/20 with a fixed seed (42): 2,944 training / 736 validation images. The official test part (3,669 images) is evaluated once.
 
 ## Packages
-Python 3, PyTorch, torchvision, grad-cam (pytorch-grad-cam), numpy, matplotlib, Pillow. Versions: [to be filled in from Colab].
+Python 3, PyTorch, torchvision, grad-cam (pytorch-grad-cam), numpy, matplotlib, Pillow. Versions (Google Colab): torch 2.14.1+cu130, torchvision 0.29.1+cu130, grad-cam 1.5.7.
 
 ## How to run
 1. Open [`colab_notebook/Gradcam_pets_final.ipynb`](colab_notebook/Gradcam_pets_final.ipynb) in Google Colab (File → Upload notebook; select a GPU runtime).
@@ -54,9 +54,8 @@ Examples and figures are in `results/`:
 ## Limitations
 Grad-CAM shows where the model looks, not which feature it uses. Heatmaps are coarse (7×7 feature maps). The two models use different target layers. Each model was trained once. No multi-layer comparison.
 
-## Presentation and video
+## Presentation
 - Slides: [`slides/`](slides/) (PowerPoint and PDF)
-- Demo video: [link to be added]
 
 ## References and credits
 - R. R. Selvaraju et al., "Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization," ICCV 2017. https://arxiv.org/abs/1610.02391
