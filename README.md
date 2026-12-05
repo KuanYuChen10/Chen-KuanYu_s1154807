@@ -39,6 +39,7 @@ Python 3, PyTorch, torchvision, grad-cam (pytorch-grad-cam), numpy, matplotlib, 
 
 ## How to run
 1. Open [`colab_notebook/Gradcam_pets_final.ipynb`](colab_notebook/Gradcam_pets_final.ipynb) in Google Colab (File → Upload notebook; select a GPU runtime).
+   To read the notebook with all cells and outputs without running it, open it in [nbviewer](https://nbviewer.org/github/KuanYuChen10/Chen-KuanYu_s1154807/blob/main/colab_notebook/Gradcam_pets_final.ipynb). GitHub's own preview stops after cell 10 because the file is large (19 MB because of the saved figures); the file itself is complete.
 2. Run all cells from top to bottom. Weights, training logs and figures are saved to `MyDrive/gradcam_pets/`. If saved weights exist there, training is skipped; otherwise both models are trained (about 8 epochs each). Re-training on a different GPU can give slightly different numbers.
 
 ## Results
