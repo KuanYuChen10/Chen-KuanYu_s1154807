@@ -1,9 +1,10 @@
 # Explainable Image Recognition with Grad-CAM on Oxford-IIIT Pets
 
-Author: Chen KuanYu (student ID 1154807)
+Author: 陳冠豫 (Chen KuanYu), student ID 1154807
 Course: EEB532 Pattern Recognition, Final Project (Topic 2: Explainable Image Recognition, Grad-CAM)
 
 ## Contents
+- [Repository structure](#repository-structure)
 - [Goal](#goal)
 - [Dataset](#dataset)
 - [Split](#split)
@@ -11,8 +12,18 @@ Course: EEB532 Pattern Recognition, Final Project (Topic 2: Explainable Image Re
 - [How to run](#how-to-run)
 - [Results](#results)
 - [Limitations](#limitations)
-- [Presentation](#presentation)
+- [Report and presentation](#report-and-presentation)
 - [References and credits](#references-and-credits)
+
+## Repository structure
+| Required item | Where |
+|---|---|
+| Final project report | `report/` (`report.pdf`, `index.html`) |
+| Reference papers | `papers/` |
+| Presentation slides | `slides/` |
+| Source code | `colab_notebook/Gradcam_pets_final.ipynb` |
+| Experimental results (figures) | `results/` |
+| README | this file |
 
 ## Goal
 Find out which image regions influence the breed prediction of a CNN. Two ImageNet-pretrained models (ResNet18 and MobileNetV3-Large) are fine-tuned on Oxford-IIIT Pet, and Grad-CAM heatmaps are compared for correct vs. incorrect predictions and between the two models. I also implement Grad-CAM myself and verify it against the official library.
@@ -36,7 +47,7 @@ Test accuracy (3,669 images, one training run each):
 - ResNet18: 3,245 / 3,669 = 88.44% (best epoch 7)
 - MobileNetV3-Large: 3,185 / 3,669 = 86.81% (best epoch 5)
 
-Both correct 3,019; only ResNet18 correct 226; only MobileNetV3 correct 166; both wrong 258 (McNemar p ≈ 0.003).
+Both correct 3,019; only ResNet18 correct 226; only MobileNetV3 correct 166; both wrong 258.
 
 Findings:
 - Both models look at the animal, not the background (peak of the heatmap on the animal in more than 98% of test images).
@@ -54,13 +65,14 @@ Examples and figures are in `results/`:
 ## Limitations
 Grad-CAM shows where the model looks, not which feature it uses. Heatmaps are coarse (7×7 feature maps). The two models use different target layers. Each model was trained once. No multi-layer comparison.
 
-## Presentation
--  Slides (PDF, viewable on GitHub): [slides/Grad-CAM on Oxford-IIIT Pets.pdf](slides/Grad-CAM%20on%20Oxford-IIIT%20Pets.pdf)
-- Slides (PowerPoint, download to open): [slides/Grad-CAM on Oxford-IIIT Pets.pptx](slides/Grad-CAM%20on%20Oxford-IIIT%20Pets.pptx)
+## Report and presentation
+- Final report: [`report/report.pdf`](report/report.pdf) (PDF; the HTML source `report/index.html` must be downloaded to view with figures)
+- Reference papers: [`papers/`](papers/)
+- Slides: [`slides/`](slides/) (PowerPoint and PDF)
 
 ## References and credits
 - R. R. Selvaraju et al., "Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization," ICCV 2017. https://arxiv.org/abs/1610.02391
 - J. Gildenblat and contributors, pytorch-grad-cam (MIT license), https://github.com/jacobgil/pytorch-grad-cam. Used as the reference implementation; my own Grad-CAM function is checked against it.
 - O. M. Parkhi, A. Vedaldi, A. Zisserman, C. V. Jawahar, "Cats and Dogs," CVPR 2012 (Oxford-IIIT Pet).
 - K. He et al., "Deep Residual Learning for Image Recognition," CVPR 2016; A. Howard et al., "Searching for MobileNetV3," ICCV 2019.
-- AI tools (Claude) were used to help with code development and documentation; I reviewed and can explain all code.
+- AI tools were used to assist with coding; I reviewed and can explain all code.
