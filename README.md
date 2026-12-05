@@ -68,7 +68,7 @@ Grad-CAM shows where the model looks, not which feature it uses. Heatmaps are co
 ## Report and presentation
 - Final report: [`report/report.pdf`](report/report.pdf)
 - Report (web page): https://kuanyuchen10.github.io/Chen-KuanYu_s1154807/report/
-- Reference papers: [`papers/`](papers/)
+- Reference papers: [`papers/`](papers/) (These papers are copyrighted by their authors and are included only as course references)
 - Slides: [`slides/`](slides/) (PowerPoint and PDF)
 
 ## References and credits
