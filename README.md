@@ -40,7 +40,6 @@ Python 3, PyTorch, torchvision, grad-cam (pytorch-grad-cam), numpy, matplotlib, 
 ## How to run
 1. Open [`colab_notebook/Gradcam_pets_final.ipynb`](colab_notebook/Gradcam_pets_final.ipynb) in Google Colab (File → Upload notebook; select a GPU runtime).
 2. Run all cells from top to bottom. Weights, training logs and figures are saved to `MyDrive/gradcam_pets/`. If saved weights exist there, training is skipped; otherwise both models are trained (about 8 epochs each). Re-training on a different GPU can give slightly different numbers.
-3. Optional: my trained weights (`resnet18.pth`, `mobilenet_v3_large.pth`) and training logs: [weights link to be added]. Copy them to `MyDrive/gradcam_pets/` to reproduce the exact numbers below without training.
 
 ## Results
 Test accuracy (3,669 images, one training run each):
